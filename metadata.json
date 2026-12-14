@@ -1,0 +1,6 @@
+{
+  "name": "Volt Breaker",
+  "description": "Fast-paced neon arcade brick-breaker with responsive paddle physics, multi-ball and twin laser power-ups, decaying screen-shake feedback, multi-phase bosses every five stages, and a local high-score leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
